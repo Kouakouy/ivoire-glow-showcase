@@ -4,38 +4,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Côte d'Ivoire - Terre de Diversité</title>
+    <title>Côte d'Ivoire 2084 - Future Nation</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link href="styles.css" rel="stylesheet">
 </head>
 <body>
+    <!-- Particle Background -->
+    <div id="particles-background"></div>
+    <div id="neural-network"></div>
+
     <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="navbar">
+    <nav class="navbar navbar-expand-lg fixed-top futuristic-nav" id="navbar">
         <div class="container">
-            <a class="navbar-brand" href="#" id="logo">
-                <i class="fas fa-globe-africa me-2"></i>
-                Côte d'Ivoire
+            <a class="navbar-brand futuristic-brand" href="#" id="logo">
+                <div class="logo-container">
+                    <div class="logo-hexagon">
+                        <i class="fas fa-globe-africa"></i>
+                    </div>
+                    <span class="logo-text">CÔTE D'IVOIRE 2084</span>
+                </div>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
+            <button class="navbar-toggler futuristic-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span></span>
+                <span></span>
+                <span></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
-                        <a class="nav-link" href="#accueil">Accueil</a>
+                        <a class="nav-link futuristic-link" href="#accueil" data-text="ACCUEIL">ACCUEIL</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#culture">Culture</a>
+                        <a class="nav-link futuristic-link" href="#culture" data-text="CULTURE">CULTURE</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#nature">Nature</a>
+                        <a class="nav-link futuristic-link" href="#nature" data-text="NATURE">NATURE</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#economie">Économie</a>
+                        <a class="nav-link futuristic-link" href="#economie" data-text="ÉCONOMIE">ÉCONOMIE</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact</a>
+                        <a class="nav-link futuristic-link" href="#contact" data-text="CONTACT">CONTACT</a>
                     </li>
                 </ul>
             </div>
@@ -43,60 +54,117 @@
     </nav>
 
     <!-- Hero Section -->
-    <section id="accueil" class="hero-section">
-        <div class="hero-overlay"></div>
-        <div class="container h-100">
+    <section id="accueil" class="hero-section-futuristic">
+        <div class="hero-3d-container">
+            <div class="floating-elements">
+                <div class="floating-orb orb-1"></div>
+                <div class="floating-orb orb-2"></div>
+                <div class="floating-orb orb-3"></div>
+            </div>
+            <div class="holographic-overlay"></div>
+        </div>
+        
+        <div class="container h-100 position-relative">
             <div class="row h-100 align-items-center">
                 <div class="col-lg-8">
-                    <h1 class="hero-title">
-                        <span class="title-line">Découvrez la</span>
-                        <span class="title-line highlight">Côte d'Ivoire</span>
-                        <span class="title-line">Terre de Diversité</span>
-                    </h1>
-                    <p class="hero-subtitle">
-                        Un pays aux mille visages, riche de sa culture, de sa nature luxuriante et de son économie dynamique
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="#culture" class="btn btn-primary btn-lg me-3">Explorez</a>
-                        <a href="#nature" class="btn btn-outline-light btn-lg">Découvrez</a>
+                    <div class="hero-content-futuristic">
+                        <div class="glitch-container">
+                            <h1 class="hero-title-futuristic glitch" data-text="CÔTE D'IVOIRE">
+                                <span class="title-line-future">CÔTE</span>
+                                <span class="title-line-future">D'IVOIRE</span>
+                                <span class="title-subtitle-future">2 0 8 4</span>
+                            </h1>
+                        </div>
+                        <p class="hero-subtitle-futuristic typewriter">
+                            <span class="typewriter-text">NATION FUTURISTE • TECHNOLOGIE AVANCÉE • INNOVATION SANS LIMITES</span>
+                        </p>
+                        <div class="hero-buttons-futuristic">
+                            <button class="btn-holographic primary">
+                                <span>EXPLORER LE FUTUR</span>
+                                <div class="btn-particles"></div>
+                            </button>
+                            <button class="btn-holographic secondary">
+                                <span>DÉCOUVRIR</span>
+                                <div class="btn-particles"></div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="hero-visual">
+                        <div class="rotating-globe">
+                            <div class="globe-rings">
+                                <div class="ring ring-1"></div>
+                                <div class="ring ring-2"></div>
+                                <div class="ring ring-3"></div>
+                            </div>
+                            <div class="globe-core">
+                                <i class="fas fa-globe-africa"></i>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-        <div class="scroll-indicator">
-            <div class="scroll-arrow"></div>
+
+        <div class="scroll-indicator-futuristic">
+            <div class="quantum-scroll">
+                <div class="quantum-particles"></div>
+            </div>
         </div>
     </section>
 
     <!-- Culture Section -->
-    <section id="culture" class="section-padding">
+    <section id="culture" class="section-futuristic culture-section">
+        <div class="section-background">
+            <div class="matrix-rain"></div>
+        </div>
         <div class="container">
             <div class="row">
                 <div class="col-12 text-center mb-5">
-                    <h2 class="section-title">Culture & Traditions</h2>
-                    <p class="section-subtitle">Une mosaïque de cultures et de traditions ancestrales</p>
+                    <h2 class="section-title-futuristic" data-aos="fade-up">
+                        <span class="cyber-text">CULTURE</span>
+                        <span class="neon-text">DIGITALE</span>
+                    </h2>
+                    <p class="section-subtitle-futuristic">Traditions ancestrales fusionnées avec l'innovation technologique</p>
                 </div>
             </div>
-            <div class="row align-items-center">
+            <div class="row">
                 <div class="col-lg-6 mb-4">
-                    <div class="culture-card">
-                        <div class="card-icon">
-                            <i class="fas fa-music"></i>
+                    <div class="futuristic-card culture-card-1">
+                        <div class="card-hologram"></div>
+                        <div class="card-content">
+                            <div class="card-icon-futuristic">
+                                <i class="fas fa-music"></i>
+                                <div class="icon-pulse"></div>
+                            </div>
+                            <h4 class="card-title-cyber">MUSIQUE QUANTIQUE</h4>
+                            <p>Sons traditionnels amplifiés par IA et réalité augmentée</p>
+                            <div class="data-visualization">
+                                <div class="data-bar" data-value="95"></div>
+                                <div class="data-bar" data-value="87"></div>
+                                <div class="data-bar" data-value="92"></div>
+                            </div>
                         </div>
-                        <h4>Musique et Danse</h4>
-                        <p>Le zouglou, le coupé-décalé et les danses traditionnelles rythment la vie ivoirienne</p>
-                    </div>
-                    <div class="culture-card">
-                        <div class="card-icon">
-                            <i class="fas fa-palette"></i>
-                        </div>
-                        <h4>Artisanat</h4>
-                        <p>Sculptures sur bois, tissages colorés et masques traditionnels témoignent du savoir-faire ancestral</p>
                     </div>
                 </div>
-                <div class="col-lg-6">
-                    <div class="image-container culture-image">
-                        <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?w=600&h=400&fit=crop" alt="Culture ivoirienne" class="img-fluid rounded">
+                <div class="col-lg-6 mb-4">
+                    <div class="futuristic-card culture-card-2">
+                        <div class="card-hologram"></div>
+                        <div class="card-content">
+                            <div class="card-icon-futuristic">
+                                <i class="fas fa-palette"></i>
+                                <div class="icon-pulse"></div>
+                            </div>
+                            <h4 class="card-title-cyber">ART HOLOGRAPHIQUE</h4>
+                            <p>Sculptures 3D et créations numériques interactives</p>
+                            <div class="neural-pattern">
+                                <div class="neural-node"></div>
+                                <div class="neural-node"></div>
+                                <div class="neural-node"></div>
+                                <div class="neural-connection"></div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -104,45 +172,69 @@
     </section>
 
     <!-- Nature Section -->
-    <section id="nature" class="section-padding bg-light">
+    <section id="nature" class="section-futuristic nature-section">
         <div class="container">
             <div class="row">
                 <div class="col-12 text-center mb-5">
-                    <h2 class="section-title">Nature Luxuriante</h2>
-                    <p class="section-subtitle">Des forêts tropicales aux savanes, une biodiversité exceptionnelle</p>
+                    <h2 class="section-title-futuristic">
+                        <span class="eco-text">ÉCO</span>
+                        <span class="system-text">SYSTÈME</span>
+                    </h2>
+                    <p class="section-subtitle-futuristic">Biodiversité préservée par la technologie verte</p>
                 </div>
             </div>
             <div class="row">
                 <div class="col-lg-4 mb-4">
-                    <div class="nature-card">
-                        <div class="nature-image">
-                            <img src="https://images.unsplash.com/photo-1482938289607-e9573fc25ebb?w=400&h=300&fit=crop" alt="Forêts" class="img-fluid">
+                    <div class="nature-card-futuristic">
+                        <div class="card-scanner"></div>
+                        <div class="nature-visual">
+                            <div class="ecosystem-viz forest">
+                                <div class="eco-particles"></div>
+                            </div>
                         </div>
-                        <div class="nature-content">
-                            <h5>Forêts Tropicales</h5>
-                            <p>Des écosystèmes riches abritant une faune et une flore uniques</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 mb-4">
-                    <div class="nature-card">
-                        <div class="nature-image">
-                            <img src="https://images.unsplash.com/photo-1466721591366-2d5fba72006d?w=400&h=300&fit=crop" alt="Savane" class="img-fluid">
-                        </div>
-                        <div class="nature-content">
-                            <h5>Savanes</h5>
-                            <p>Vastes étendues où cohabitent éléphants, antilopes et de nombreuses espèces</p>
+                        <div class="nature-data">
+                            <h5 class="nature-title">FORÊTS INTELLIGENTES</h5>
+                            <p>Écosystèmes connectés et auto-régulés</p>
+                            <div class="progress-ring">
+                                <div class="ring-progress" data-progress="85"></div>
+                                <span class="progress-text">85%</span>
+                            </div>
                         </div>
                     </div>
                 </div>
                 <div class="col-lg-4 mb-4">
-                    <div class="nature-card">
-                        <div class="nature-image">
-                            <img src="https://images.unsplash.com/photo-1469041797191-50ace28483c3?w=400&h=300&fit=crop" alt="Côtes" class="img-fluid">
+                    <div class="nature-card-futuristic">
+                        <div class="card-scanner"></div>
+                        <div class="nature-visual">
+                            <div class="ecosystem-viz savanna">
+                                <div class="eco-particles"></div>
+                            </div>
                         </div>
-                        <div class="nature-content">
-                            <h5>Côtes Atlantiques</h5>
-                            <p>Plus de 500 km de littoral avec des plages paradisiaques</p>
+                        <div class="nature-data">
+                            <h5 class="nature-title">SAVANES DIGITALES</h5>
+                            <p>Surveillance par drones et protection IA</p>
+                            <div class="progress-ring">
+                                <div class="ring-progress" data-progress="92"></div>
+                                <span class="progress-text">92%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="nature-card-futuristic">
+                        <div class="card-scanner"></div>
+                        <div class="nature-visual">
+                            <div class="ecosystem-viz ocean">
+                                <div class="eco-particles"></div>
+                            </div>
+                        </div>
+                        <div class="nature-data">
+                            <h5 class="nature-title">OCÉANS CONNECTÉS</h5>
+                            <p>Monitoring en temps réel des écosystèmes marins</p>
+                            <div class="progress-ring">
+                                <div class="ring-progress" data-progress="78"></div>
+                                <span class="progress-text">78%</span>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -151,40 +243,75 @@
     </section>
 
     <!-- Economy Section -->
-    <section id="economie" class="section-padding">
+    <section id="economie" class="section-futuristic economy-section">
         <div class="container">
             <div class="row">
                 <div class="col-12 text-center mb-5">
-                    <h2 class="section-title">Économie Dynamique</h2>
-                    <p class="section-subtitle">Premier producteur mondial de cacao et économie en pleine croissance</p>
+                    <h2 class="section-title-futuristic">
+                        <span class="quantum-text">ÉCONOMIE</span>
+                        <span class="digital-text">QUANTIQUE</span>
+                    </h2>
+                    <p class="section-subtitle-futuristic">Blockchain, crypto-monnaie et commerce spatial</p>
                 </div>
             </div>
-            <div class="row align-items-center">
-                <div class="col-lg-6 mb-4">
-                    <div class="economy-stats">
-                        <div class="stat-item">
-                            <div class="stat-number" data-target="40">0</div>
-                            <div class="stat-label">% de la production mondiale de cacao</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-number" data-target="25">0</div>
-                            <div class="stat-label">Millions d'habitants</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-number" data-target="7">0</div>
-                            <div class="stat-label">% de croissance annuelle</div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="stats-dashboard">
+                        <div class="dashboard-grid">
+                            <div class="stat-cube">
+                                <div class="cube-face front">
+                                    <div class="stat-number-quantum" data-target="40">0</div>
+                                    <div class="stat-label-cyber">BLOCKCHAIN CACAO</div>
+                                </div>
+                            </div>
+                            <div class="stat-cube">
+                                <div class="cube-face front">
+                                    <div class="stat-number-quantum" data-target="25">0</div>
+                                    <div class="stat-label-cyber">CITOYENS AUGMENTÉS</div>
+                                </div>
+                            </div>
+                            <div class="stat-cube">
+                                <div class="cube-face front">
+                                    <div class="stat-number-quantum" data-target="150">0</div>
+                                    <div class="stat-label-cyber">CROISSANCE EXPONENTIELLE</div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
                 <div class="col-lg-6">
-                    <div class="economy-content">
-                        <h4>Secteurs Clés</h4>
-                        <ul class="economy-list">
-                            <li><i class="fas fa-seedling text-success"></i> Agriculture (cacao, café, anacarde)</li>
-                            <li><i class="fas fa-industry text-primary"></i> Industries manufacturières</li>
-                            <li><i class="fas fa-ship text-info"></i> Services portuaires</li>
-                            <li><i class="fas fa-coins text-warning"></i> Secteur financier</li>
-                        </ul>
+                    <div class="economic-matrix">
+                        <h4 class="matrix-title">SECTEURS QUANTIQUES</h4>
+                        <div class="matrix-items">
+                            <div class="matrix-item">
+                                <div class="item-icon"><i class="fas fa-seedling"></i></div>
+                                <div class="item-text">Agriculture Robotisée</div>
+                                <div class="item-level">
+                                    <div class="level-bar" data-level="95"></div>
+                                </div>
+                            </div>
+                            <div class="matrix-item">
+                                <div class="item-icon"><i class="fas fa-microchip"></i></div>
+                                <div class="item-text">Industries IA</div>
+                                <div class="item-level">
+                                    <div class="level-bar" data-level="88"></div>
+                                </div>
+                            </div>
+                            <div class="matrix-item">
+                                <div class="item-icon"><i class="fas fa-rocket"></i></div>
+                                <div class="item-text">Commerce Spatial</div>
+                                <div class="item-level">
+                                    <div class="level-bar" data-level="76"></div>
+                                </div>
+                            </div>
+                            <div class="matrix-item">
+                                <div class="item-icon"><i class="fas fa-bitcoin"></i></div>
+                                <div class="item-text">CryptoCFA</div>
+                                <div class="item-level">
+                                    <div class="level-bar" data-level="92"></div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -192,38 +319,51 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="section-padding bg-dark text-white">
+    <section id="contact" class="section-futuristic contact-section">
         <div class="container">
             <div class="row">
                 <div class="col-12 text-center mb-5">
-                    <h2 class="section-title text-white">Visitez la Côte d'Ivoire</h2>
-                    <p class="section-subtitle">Planifiez votre voyage et découvrez nos merveilles</p>
+                    <h2 class="section-title-futuristic">
+                        <span class="transmission-text">TRANSMISSION</span>
+                        <span class="quantum-text">QUANTIQUE</span>
+                    </h2>
+                    <p class="section-subtitle-futuristic">Connectez-vous au réseau neural ivoirien</p>
                 </div>
             </div>
             <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="contact-info text-center">
-                        <div class="row">
-                            <div class="col-md-4 mb-3">
-                                <div class="contact-item">
-                                    <i class="fas fa-map-marker-alt mb-3"></i>
-                                    <h5>Capitale</h5>
-                                    <p>Yamoussoukro<br>Abidjan (économique)</p>
+                <div class="col-lg-10">
+                    <div class="contact-grid-futuristic">
+                        <div class="contact-pod">
+                            <div class="pod-scanner"></div>
+                            <div class="pod-content">
+                                <div class="pod-icon">
+                                    <i class="fas fa-satellite-dish"></i>
+                                    <div class="signal-waves"></div>
                                 </div>
+                                <h5 class="pod-title">STATION CENTRALE</h5>
+                                <p>Yamoussoukro Digital Hub<br>Abidjan Cyber District</p>
                             </div>
-                            <div class="col-md-4 mb-3">
-                                <div class="contact-item">
-                                    <i class="fas fa-phone mb-3"></i>
-                                    <h5>Office du Tourisme</h5>
-                                    <p>+225 XX XX XX XX</p>
+                        </div>
+                        <div class="contact-pod">
+                            <div class="pod-scanner"></div>
+                            <div class="pod-content">
+                                <div class="pod-icon">
+                                    <i class="fas fa-wifi"></i>
+                                    <div class="signal-waves"></div>
                                 </div>
+                                <h5 class="pod-title">FRÉQUENCE NEURAL</h5>
+                                <p>+225.QNT.2084.CI</p>
                             </div>
-                            <div class="col-md-4 mb-3">
-                                <div class="contact-item">
-                                    <i class="fas fa-envelope mb-3"></i>
-                                    <h5>Email</h5>
-                                    <p>info@cotedivoire-tourisme.ci</p>
+                        </div>
+                        <div class="contact-pod">
+                            <div class="pod-scanner"></div>
+                            <div class="pod-content">
+                                <div class="pod-icon">
+                                    <i class="fas fa-paper-plane"></i>
+                                    <div class="signal-waves"></div>
                                 </div>
+                                <h5 class="pod-title">CANAL QUANTIQUE</h5>
+                                <p>quantum@cotedivoire2084.space</p>
                             </div>
                         </div>
                     </div>
@@ -233,18 +373,18 @@
     </section>
 
     <!-- Footer -->
-    <footer class="bg-black text-white py-4">
+    <footer class="footer-futuristic">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-md-6">
-                    <p class="mb-0">&copy; 2024 Côte d'Ivoire Tourism. Tous droits réservés.</p>
+                    <p class="footer-text">&copy; 2084 Côte d'Ivoire Quantum Nation. Tous droits réservés dans l'univers.</p>
                 </div>
                 <div class="col-md-6 text-md-end">
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    <div class="social-network">
+                        <a href="#" class="social-node"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-node"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-node"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-node"><i class="fab fa-discord"></i></a>
                     </div>
                 </div>
             </div>
@@ -254,6 +394,7 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
