@@ -1,0 +1,459 @@
+
+/* Variables CSS inspirées du drapeau ivoirien */
+:root {
+  --orange-primary: #FF8500;
+  --orange-light: #FFB366;
+  --white-pure: #FFFFFF;
+  --green-primary: #009639;
+  --green-light: #4CAF50;
+  --dark-primary: #1a1a1a;
+  --dark-secondary: #2d2d2d;
+  --gold: #FFD700;
+}
+
+/* Reset et styles de base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: var(--dark-primary);
+  overflow-x: hidden;
+}
+
+.section-padding {
+  padding: 100px 0;
+}
+
+/* Navigation */
+.navbar {
+  background: linear-gradient(135deg, rgba(255, 133, 0, 0.95), rgba(0, 150, 57, 0.95));
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.navbar.scrolled {
+  background: linear-gradient(135deg, rgba(255, 133, 0, 0.98), rgba(0, 150, 57, 0.98));
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--white-pure) !important;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+  transform: scale(1.05);
+}
+
+.nav-link {
+  color: var(--white-pure) !important;
+  font-weight: 500;
+  margin: 0 10px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 50%;
+  background: var(--gold);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Hero Section */
+.hero-section {
+  height: 100vh;
+  background: linear-gradient(45deg, 
+    rgba(255, 133, 0, 0.8), 
+    rgba(255, 255, 255, 0.1), 
+    rgba(0, 150, 57, 0.8)),
+    url('https://images.unsplash.com/photo-1482938289607-e9573fc25ebb?w=1920&h=1080&fit=crop') center/cover;
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: white;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, 
+    rgba(255, 133, 0, 0.7), 
+    rgba(255, 255, 255, 0.1), 
+    rgba(0, 150, 57, 0.7));
+  z-index: 1;
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: 900;
+  margin-bottom: 30px;
+  line-height: 1.1;
+}
+
+.title-line {
+  display: block;
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+.highlight {
+  background: linear-gradient(45deg, var(--gold), var(--orange-light));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 5rem;
+}
+
+.hero-subtitle {
+  font-size: 1.4rem;
+  margin-bottom: 40px;
+  opacity: 0;
+  transform: translateY(30px);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.hero-buttons {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.btn-primary {
+  background: linear-gradient(45deg, var(--orange-primary), var(--orange-light));
+  border: none;
+  padding: 15px 35px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 20px rgba(255, 133, 0, 0.3);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(255, 133, 0, 0.4);
+  background: linear-gradient(45deg, var(--orange-light), var(--orange-primary));
+}
+
+.btn-outline-light {
+  border: 2px solid white;
+  padding: 15px 35px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+  background: white;
+  color: var(--orange-primary);
+  transform: translateY(-2px);
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.scroll-arrow {
+  width: 2px;
+  height: 50px;
+  background: white;
+  position: relative;
+  animation: scroll-bounce 2s infinite;
+}
+
+.scroll-arrow::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: -3px;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid white;
+  border-bottom: 2px solid white;
+  transform: rotate(45deg);
+}
+
+@keyframes scroll-bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-10px); }
+  60% { transform: translateY(-5px); }
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  background: linear-gradient(45deg, var(--orange-primary), var(--green-primary));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.section-subtitle {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 50px;
+}
+
+/* Culture Section */
+.culture-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border-left: 4px solid var(--orange-primary);
+}
+
+.culture-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(45deg, var(--orange-primary), var(--orange-light));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  color: white;
+  font-size: 1.5rem;
+}
+
+.culture-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.culture-image img {
+  transition: transform 0.5s ease;
+}
+
+.culture-image:hover img {
+  transform: scale(1.1);
+}
+
+/* Nature Section */
+.nature-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.nature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.nature-image {
+  height: 200px;
+  overflow: hidden;
+  position: relative;
+}
+
+.nature-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.nature-card:hover .nature-image img {
+  transform: scale(1.1);
+}
+
+.nature-content {
+  padding: 25px;
+}
+
+.nature-content h5 {
+  color: var(--green-primary);
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* Economy Section */
+.economy-stats {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+.stat-item {
+  text-align: center;
+  padding: 30px;
+  background: linear-gradient(135deg, var(--orange-primary), var(--green-primary));
+  border-radius: 15px;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.stat-item:hover {
+  transform: translateY(-5px);
+}
+
+.stat-number {
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.stat-label {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.economy-content h4 {
+  color: var(--green-primary);
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.economy-list {
+  list-style: none;
+  padding: 0;
+}
+
+.economy-list li {
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 1.1rem;
+}
+
+.economy-list li:last-child {
+  border-bottom: none;
+}
+
+.economy-list li i {
+  margin-right: 15px;
+  font-size: 1.2rem;
+}
+
+/* Contact Section */
+.contact-item {
+  padding: 30px;
+  text-align: center;
+}
+
+.contact-item i {
+  font-size: 2.5rem;
+  color: var(--orange-primary);
+  margin-bottom: 20px;
+}
+
+.contact-item h5 {
+  color: var(--orange-primary);
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* Footer */
+.social-links a {
+  color: white;
+  font-size: 1.5rem;
+  margin-left: 15px;
+  transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+  color: var(--orange-primary);
+  transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .highlight {
+    font-size: 3rem;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .btn-primary, .btn-outline-light {
+    padding: 12px 25px;
+    font-size: 0.9rem;
+  }
+  
+  .stat-number {
+    font-size: 2rem;
+  }
+  
+  .economy-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Animations supplémentaires */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.slide-in-left {
+  opacity: 0;
+  transform: translateX(-50px);
+}
+
+.slide-in-right {
+  opacity: 0;
+  transform: translateX(50px);
+}
+
+.scale-in {
+  opacity: 0;
+  transform: scale(0.8);
+}
+
+/* Effet de parallaxe */
+.parallax-element {
+  transform: translateY(0);
+}
