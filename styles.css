@@ -26,7 +26,11 @@ body {
 }
 
 .section-padding {
-  padding: 100px 0;
+  padding: 80px 0;
+}
+
+.section-padding-small {
+  padding: 60px 0;
 }
 
 /* Navigation */
@@ -226,6 +230,76 @@ body {
   margin-bottom: 50px;
 }
 
+/* Timeline Histoire */
+.timeline-container {
+  position: relative;
+  padding-left: 30px;
+}
+
+.timeline-container::before {
+  content: '';
+  position: absolute;
+  left: 15px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(to bottom, var(--orange-primary), var(--green-primary));
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 40px;
+  padding-left: 40px;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  top: 10px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--orange-primary);
+  border: 3px solid white;
+  box-shadow: 0 0 0 3px var(--orange-primary);
+}
+
+.timeline-date {
+  font-weight: bold;
+  color: var(--orange-primary);
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.timeline-content h5 {
+  color: var(--green-primary);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.histoire-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.image-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+  color: white;
+  padding: 30px;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+
+.histoire-image:hover .image-overlay {
+  transform: translateY(0);
+}
+
 /* Culture Section */
 .culture-card {
   background: white;
@@ -267,6 +341,48 @@ body {
 
 .culture-image:hover img {
   transform: scale(1.1);
+}
+
+/* Gastronomie Section */
+.food-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.food-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.food-image {
+  height: 200px;
+  overflow: hidden;
+  position: relative;
+}
+
+.food-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.food-card:hover .food-image img {
+  transform: scale(1.15) rotate(2deg);
+}
+
+.food-content {
+  padding: 20px;
+}
+
+.food-content h5 {
+  color: var(--orange-primary);
+  font-weight: 700;
+  margin-bottom: 10px;
 }
 
 /* Nature Section */
@@ -311,6 +427,75 @@ body {
   margin-bottom: 15px;
 }
 
+/* Attractions Section */
+.attraction-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.attraction-card.large {
+  height: 400px;
+}
+
+.attraction-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.attraction-image {
+  height: 200px;
+  overflow: hidden;
+  position: relative;
+}
+
+.attraction-image.small {
+  height: 120px;
+}
+
+.attraction-card.large .attraction-image {
+  height: 250px;
+}
+
+.attraction-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.attraction-card:hover .attraction-image img {
+  transform: scale(1.1);
+}
+
+.attraction-content {
+  padding: 20px;
+}
+
+.attraction-content h4, .attraction-content h5 {
+  color: var(--green-primary);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.attraction-features {
+  margin-top: 15px;
+}
+
+.feature-badge {
+  display: inline-block;
+  background: linear-gradient(45deg, var(--orange-primary), var(--orange-light));
+  color: white;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  margin-right: 8px;
+  margin-bottom: 5px;
+}
+
 /* Economy Section */
 .economy-stats {
   display: grid;
@@ -329,7 +514,7 @@ body {
 }
 
 .stat-item:hover {
-  transform: translateY(-5px);
+  transform: translateY(-5px) scale(1.05);
 }
 
 .stat-number {
@@ -358,6 +543,12 @@ body {
   padding: 15px 0;
   border-bottom: 1px solid #eee;
   font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.economy-list li:hover {
+  transform: translateX(10px);
+  color: var(--orange-primary);
 }
 
 .economy-list li:last-child {
@@ -373,12 +564,23 @@ body {
 .contact-item {
   padding: 30px;
   text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.contact-item:hover {
+  transform: translateY(-5px);
 }
 
 .contact-item i {
   font-size: 2.5rem;
   color: var(--orange-primary);
   margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.contact-item:hover i {
+  transform: scale(1.2);
+  color: var(--gold);
 }
 
 .contact-item h5 {
@@ -397,7 +599,7 @@ body {
 
 .social-links a:hover {
   color: var(--orange-primary);
-  transform: translateY(-2px);
+  transform: translateY(-2px) scale(1.2);
 }
 
 /* Responsive Design */
@@ -430,6 +632,22 @@ body {
   .economy-stats {
     grid-template-columns: 1fr;
   }
+  
+  .section-padding {
+    padding: 60px 0;
+  }
+  
+  .section-padding-small {
+    padding: 40px 0;
+  }
+  
+  .timeline-container {
+    padding-left: 20px;
+  }
+  
+  .timeline-item {
+    padding-left: 30px;
+  }
 }
 
 /* Animations supplémentaires */
@@ -456,4 +674,20 @@ body {
 /* Effet de parallaxe */
 .parallax-element {
   transform: translateY(0);
+}
+
+/* Animations pour les nouvelles sections */
+.bounce-in {
+  opacity: 0;
+  transform: scale(0.3);
+}
+
+.flip-in {
+  opacity: 0;
+  transform: rotateY(-90deg);
+}
+
+.zoom-in {
+  opacity: 0;
+  transform: scale(0.5);
 }
